@@ -45,6 +45,8 @@ Spokane, WA | Open to remote, hybrid, or relocation | [509-251-0217](tel:+150925
 
 Full-stack engineer with 4+ years building operational software, APIs, and cloud integrations. I work directly with stakeholders to turn real workflows into maintainable software, from nursery inventory to customer-facing tools. I use coding agents in a review-first development workflow.
 
+I’m experimenting with building Model Context Protocol (MCP) servers for customers and setting up internal AI infrastructure for my development workflow.
+
 ## Technical Skills
 
 - **Frontend:** Angular, TypeScript, Ionic, HTML, CSS
@@ -67,11 +69,17 @@ Full-stack engineer with 4+ years building operational software, APIs, and cloud
 
 ## Projects
 
+**[Shot Lab](https://wet-ball-motion.julzdub.chatgpt.site/)** — A basketball simulator that shows how release angle and backspin affect a shot.
+
+**[Manito Wellness](https://manitowellness.com/)** — A Spokane massage therapy site with service details and online booking through Acuity.
+
 ### Basketball Training Platform
 
 **In development**
 
 Built a working coach–athlete demo with role-based views and video-based workout workflows using Angular, Bun, Supabase, and Cloudflare Stream.
+
+[Try a sample workout](workout.html) as a coach or player. No account required.
 
 ## Education
 

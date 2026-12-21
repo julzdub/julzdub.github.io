@@ -1,0 +1,51 @@
+.featured-work {
+    max-width: 33rem;
+    margin-top: 2rem;
+}
+.featured-work h2 {
+    margin: 0 0 .4rem;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+.project-link {
+    display: flex;
+    align-items: flex-start;
+    gap: .85rem;
+    padding: .8rem 0;
+    color: var(--slate-300, #475569);
+    font-size: .95rem;
+    line-height: 1.4;
+    text-decoration: none;
+}
+.project-link + .project-link { border-top: 1px solid var(--navy-800, #dee2e6); }
+.project-icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2.6rem;
+    height: 2.6rem;
+    border-radius: 50%;
+    font-size: 1.25rem;
+}
+.project-link strong {
+    display: block;
+    margin-bottom: .15rem;
+    color: var(--accent, #075bc4);
+    font-size: 1.05rem;
+}
+.project-link strong i { margin-left: .2rem; font-size: .7em; }
+.project-link:is(:hover, :focus-visible) strong {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+
+.workout-link {
+    display: inline-block;
+    padding: .6rem 0;
+    color: var(--accent, #075bc4);
+    font-size: .95rem;
+    font-weight: 650;
+    text-underline-offset: .2rem;
+}
