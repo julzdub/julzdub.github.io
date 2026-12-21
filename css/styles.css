@@ -31,6 +31,15 @@ body {
     transform: translateX(-50%);
 }
 
+.hero-actions {
+    margin-top: 2rem;
+}
+
+.hero-actions .btn {
+    font-size: clamp(1rem, 4vw, 1.125rem);
+    padding: 0.625rem 0.875rem;
+}
+
 .profile-img {
     max-width: 300px;
     margin: 0 auto;
@@ -75,6 +84,38 @@ body {
 }
 
 /* Responsive adjustments */
+@media (max-width: 991.98px) {
+    /* Split the gap below the portrait across the section boundary. */
+    #home, #about {
+        --portrait-gap: 3.5rem;
+        min-height: auto;
+    }
+
+    #home {
+        padding-block: var(--portrait-gap) calc(var(--portrait-gap) / 2);
+    }
+
+    #home .row {
+        row-gap: var(--portrait-gap);
+    }
+
+    #about {
+        padding-top: calc(var(--portrait-gap) / 2);
+    }
+}
+
+@media (max-width: 575.98px) {
+    .navbar > .container, #home > .container {
+        padding-inline: 1.5rem;
+    }
+
+    .hero-actions .btn {
+        flex: 1 0 auto;
+        max-width: 100%;
+        padding-inline: 0.625rem;
+    }
+}
+
 @media (max-width: 768px) {
     .section-container {
         padding: 40px 0;
@@ -82,6 +123,5 @@ body {
     
     .profile-img {
         max-width: 200px;
-        margin-top: 30px;
     }
 }
