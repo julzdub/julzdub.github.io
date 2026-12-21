@@ -31,6 +31,9 @@
                     <li class="nav-item">
                         <a class="nav-link" href="#resume">Resume</a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
                 </ul>
             </div>
         </div>
@@ -42,21 +45,6 @@
                     <h1 class="display-4 fw-bold">Julian Welge</h1>
                     <p class="lead">I’m a full-stack engineer in Spokane, Washington. For 4+ years, I’ve built software that helps teams manage inventory, grower contracts, and shipping.</p>
                     <a href="#resume" class="btn btn-primary btn-lg">View My Resume</a>
-                    <div class="featured-work" aria-label="Featured projects" role="group">
-                        <h2>Featured projects</h2>
-                        <a class="project-link" href="https://manitowellness.com/" target="_blank" rel="noopener noreferrer">
-                            <span class="project-icon" style="background: #deefe6; color: #216144"><i class="fa-solid fa-leaf" aria-hidden="true"></i></span>
-                            <span><strong>Manito Wellness <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></strong>A Spokane massage therapy site with service details and online booking through Acuity.</span>
-                        </a>
-                        <a class="project-link" href="#workout-app">
-                            <span class="project-icon" style="background: #e4ecff; color: #3158a4"><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></span>
-                            <span><strong>Workout Demo App <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></strong>Coaches assign basketball drills and players track their progress. See project details.</span>
-                        </a>
-                        <a class="project-link" href="https://wet-ball-motion.julzdub.chatgpt.site/" target="_blank" rel="noopener noreferrer">
-                            <span class="project-icon" style="background: #ffebd7; color: #a4420a"><i class="fa-solid fa-basketball" aria-hidden="true"></i></span>
-                            <span><strong>Shot Lab <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></strong>A basketball simulator that shows how release angle and backspin affect a shot.</span>
-                        </a>
-                    </div>
                 </div>
                 <div class="col-lg-6">
                     <img src="assets/IMG_9225.JPG" alt="Profile Photo" class="img-fluid rounded-circle profile-img">
@@ -124,7 +112,59 @@
                 </div>
             </div>
         </div>
-    </section>    <!-- Footer -->
+    </section>
+
+    <section id="projects" class="section-container" aria-labelledby="projects-title">
+        <div class="container">
+            <div class="project-layout">
+                <h2 id="projects-title">Featured projects</h2>
+                <a class="project-row" href="https://manitowellness.com/" target="_blank" rel="noopener noreferrer">
+                    <span class="project-icon wellness-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></span>
+                    <span><strong>Manito Wellness <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></strong>A Spokane massage therapy site with service details and online booking through Acuity.</span>
+                </a>
+                <div class="project-row" id="workout-app">
+                    <span class="project-icon workout-icon"><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></span>
+                    <div>
+                        <h3 id="workout-title">Workout Demo App</h3>
+                        <p>Coaches build a library of basketball drills, assign workouts, and follow each player’s progress.</p>
+                        <small>App screens shown with sample data.</small>
+                    </div>
+                </div>
+                <div id="workout-gallery" class="carousel slide" role="region" aria-roledescription="carousel" aria-labelledby="workout-title" data-bs-ride="carousel" data-bs-interval="false" tabindex="0">
+                    <div class="carousel-inner" aria-live="polite">
+                        <figure class="carousel-item active" role="group" aria-roledescription="slide" aria-label="1 of 4">
+                            <img src="assets/workout/library.png" width="880" height="1472" alt="The coach can search drills by title or description and group them by skill." loading="lazy">
+                            <figcaption>Coach’s drill library <span>1 / 4</span></figcaption>
+                        </figure>
+                        <figure class="carousel-item" role="group" aria-roledescription="slide" aria-label="2 of 4">
+                            <img src="assets/workout/players.png" width="880" height="1472" alt="The coach can review requests and see each player’s workout count." loading="lazy">
+                            <figcaption>Player connections <span>2 / 4</span></figcaption>
+                        </figure>
+                        <figure class="carousel-item" role="group" aria-roledescription="slide" aria-label="3 of 4">
+                            <img src="assets/workout/workouts.png" width="880" height="1472" alt="Four workouts show how many drills each player has completed." loading="lazy">
+                            <figcaption>Workout assignments <span>3 / 4</span></figcaption>
+                        </figure>
+                        <figure class="carousel-item" role="group" aria-roledescription="slide" aria-label="4 of 4">
+                            <img src="assets/workout/dashboard.png" width="880" height="1472" alt="A player sees a shooting workout with four drills and instructions for each." loading="lazy">
+                            <figcaption>Player’s workout <span>4 / 4</span></figcaption>
+                        </figure>
+                    </div>
+                    <button class="gallery-prev" type="button" data-bs-target="#workout-gallery" data-bs-slide="prev" aria-label="Previous workout screen">
+                        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                    </button>
+                    <button class="gallery-next" type="button" data-bs-target="#workout-gallery" data-bs-slide="next" aria-label="Next workout screen">
+                        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+                <a class="project-row" href="https://wet-ball-motion.julzdub.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+                    <span class="project-icon shot-icon"><i class="fa-solid fa-basketball" aria-hidden="true"></i></span>
+                    <span><strong>Shot Lab <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></strong>A basketball simulator that shows how release angle and backspin affect a shot.</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer class="bg-dark text-white py-4">
         <div class="container text-center">            <p>&copy; 2026 Julian Welge. All rights reserved.</p>
             <div class="social-icons">

@@ -32,14 +32,14 @@ I’m experimenting with building Model Context Protocol (MCP) servers for custo
 - Supported deployment of a QR-based attendance and continuing education credit tracker used by about 200 attendees at agricultural training events.
 - Use coding agents to help implement scoped changes, then review diffs and run checks before changes move forward.
 
+## Education
+
+**B.S. in Computer Science** | Eastern Washington University, 2022
+
 ## Projects
 
 **[Manito Wellness](https://manitowellness.com/)** — A Spokane massage therapy site with service details and online booking through Acuity.
 
-<strong id="workout-app">Workout Demo App</strong> (in development) — Built a working coach–athlete demo with role-based views and video-based workout workflows using Angular, Bun, Supabase, and Cloudflare Stream.
+**Workout Demo App** (in development) — Coaches assign basketball drills and track player progress. Players see their workouts and instructions for each drill.
 
 **[Shot Lab](https://wet-ball-motion.julzdub.chatgpt.site/)** — A basketball simulator that shows how release angle and backspin affect a shot.
-
-## Education
-
-**B.S. in Computer Science** | Eastern Washington University, 2022
