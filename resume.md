@@ -8,7 +8,7 @@ Spokane, WA | Open to remote, hybrid, or relocation | [509-251-0217](tel:+150925
 
 ## Professional Summary
 
-Full-stack engineer with 4+ years building operational software, APIs, and cloud integrations. I work directly with stakeholders to turn real workflows into maintainable software, from nursery inventory to customer-facing tools. I use coding agents in a review-first development workflow.
+Full-stack engineer with 4+ years building operational software, APIs, and cloud integrations. I work directly with stakeholders to turn real workflows into maintainable software, from warehouse operations to online ordering. I use coding agents in a review-first development workflow.
 
 I’m currently building a Model Context Protocol (MCP) server for a customer and setting up internal AI infrastructure for my development workflow.
 
@@ -25,10 +25,10 @@ I’m currently building a Model Context Protocol (MCP) server for a customer an
 
 **March 2022 – Present** | Remote, Spokane, WA
 
-- Built and continue to maintain an Angular operations app for a wholesale fruit-tree nursery to manage a large inventory, grower contracts, and shipping logistics.
-- Connected the nursery’s operations app to its public website so the client could update Azure-hosted photos from the same workflow.
-- Build REST APIs and backend services with C#/.NET and SQL. Work directly with stakeholders to define requirements, troubleshoot production issues, and iterate on features.
-- Developing an OAuth2-authenticated customer portal with role-based access to orders, shipments, payments, contracts, and inventory.
+- Helped build a single ordering and inventory system spanning a warehouse app, an internal inventory portal, a public website, and a customer portal.
+- Built and maintain an Angular portal where staff manage inventory, control online availability, and coordinate shipping.
+- Developed customer portal features for ordering from live inventory, reviewing order history, and accessing contracts and related files.
+- Build REST APIs and backend services with C#/.NET and SQL to connect internal and customer-facing applications. Work with users to define requirements and resolve production issues.
 - Supported deployment of a QR-based attendance and continuing education credit tracker used by about 200 attendees at agricultural training events.
 - Use coding agents to help implement scoped changes, then review diffs and run checks before changes move forward.
 
