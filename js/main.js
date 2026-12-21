@@ -1,6 +1,9 @@
 // Main JavaScript file for the resume website
 
 document.addEventListener('DOMContentLoaded', function() {
+    // Enable swipes and keyboard navigation without starting a slideshow.
+    window.bootstrap?.Carousel.getOrCreateInstance('#workout-gallery', { interval: false });
+
     // Smooth scrolling for navigation links
     document.querySelectorAll('nav a[href^="#"], .btn[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
@@ -84,7 +87,7 @@ I’m experimenting with building Model Context Protocol (MCP) servers for custo
 
     const resumeContent = document.getElementById('resume-content');
     if (resumeContent) {
-        fetch('resume.md')
+        fetch('resume.md?v=gallery1')
             .then(response => {
                 if (!response.ok) {
                     throw new Error('Resume markdown could not be loaded');
@@ -96,6 +99,10 @@ I’m experimenting with building Model Context Protocol (MCP) servers for custo
                 // The portfolio displays projects separately with links and screenshots.
                 const [resume] = markdown.split('\n## Projects\n');
                 resumeContent.innerHTML = marked.parse(resume);
+                // The loaded résumé changes the position of the gallery below it.
+                if (location.hash === '#projects' || location.hash === '#workout-app') {
+                    document.querySelector(location.hash).scrollIntoView({ behavior: 'instant' });
+                }
             });
     }
 }
