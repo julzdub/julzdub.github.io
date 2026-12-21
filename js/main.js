@@ -35,54 +35,47 @@ document.addEventListener('DOMContentLoaded', function() {
 function loadResumeMarkdown() {
     const fallbackMarkdown = `# Julian Welge
 
-Spokane, WA (Open to Hybrid/Relocation) | 509-251-0217 | julianwelge@gmail.com
+Spokane, WA | Open to remote, hybrid, or relocation | [509-251-0217](tel:+15092510217) | [julianwelge@gmail.com](mailto:julianwelge@gmail.com)
 
 [LinkedIn](https://www.linkedin.com/in/julian-welge-193b44132) | [GitHub](https://github.com/julzdub) | [Portfolio](https://julzdub.github.io)
 
-**AI Solutions Engineer & Full Stack Engineer**
+**Full Stack Engineer**
 
 ## Professional Summary
 
-AI Solutions Engineer and Full Stack Engineer with 4+ years of experience designing scalable web applications, backend services, and operational software systems. Strong background in Angular, C#, SQL Server, REST APIs, and Azure cloud services, with growing specialization in AI-augmented development workflows, practical automation, and modern product engineering.
+Full-stack engineer with 4+ years building operational software, APIs, and cloud integrations. I work directly with stakeholders to turn real workflows into maintainable software, from nursery inventory to customer-facing tools. I use coding agents in a review-first development workflow.
 
 ## Technical Skills
 
-- **Frontend:** Angular, TypeScript, HTML, CSS
-- **Backend:** C#, .NET, REST APIs, Microservices (TypeScript/Bun)
-- **Database:** SQL Server, Relational Data Modeling
-- **Cloud:** Azure App Services, Blob Storage, Docker, Linux
-- **AI Solutions:** OpenAI APIs, AI-assisted workflows, workflow automation, prompt engineering
-- **Tools:** Git, Postman, Agile/Scrum
+- **Frontend:** Angular, TypeScript, Ionic, HTML, CSS
+- **Backend & data:** C#, .NET, REST APIs, SQL Server, PostgreSQL, Bun, Hono
+- **Cloud & tools:** Azure App Service, Azure Blob Storage, Docker, Git, GitHub Copilot
+- **Practices:** OAuth2, role-based access, automated testing, AI-assisted development
 
 ## Professional Experience
 
-### Full Stack Engineer - Groundwork Systems, Yakima, WA
-**March 2022 - Present**
+### Full Stack Engineer — Groundwork Systems
 
-- Designed and built operational software platforms using Angular, C#, and SQL Server for large-scale agricultural operations.
-- Architected systems supporting inventory management, logistics workflows, contracts, customer operations, and internal business tooling.
-- Developed RESTful APIs and backend services powering internal applications, customer-facing portals, and integrations.
-- Applied a solutions-engineering mindset to identify opportunities for automation, cleaner workflows, and more usable data across internal and customer-facing applications.
-- Owned full lifecycle development including architecture, implementation, testing, deployment, and stakeholder collaboration.
-- Collaborated with cross-functional teams and end users in fast-paced startup environments.
+**March 2022 – Present** | Remote, Spokane, WA
 
-**Key Systems & Impact:**
-- **Inventory & Operations Platform:** Built and maintained a mission-critical inventory management application supporting centralized workflows.
-- **Customer Portal (In Progress):** Developing authenticated platform for external users to manage orders, shipments, contracts, and payments using OAuth2 and RBAC principles.
-- **Public Website + CMS:** Developed dynamic website integrated with backend systems and Azure Blob Storage for media and content management.
-- **Agricultural Event System:** Supported deployment of a QR-based certification tracking system and provided live technical guidance for 200+ users.
+- Built and continue to maintain an Angular operations app for a wholesale fruit-tree nursery to manage a large inventory, grower contracts, and shipping logistics.
+- Connected the nursery’s operations app to its public website so the client could update Azure-hosted photos from the same workflow.
+- Build REST APIs and backend services with C#/.NET and SQL. Work directly with stakeholders to define requirements, troubleshoot production issues, and iterate on features.
+- Developing an OAuth2-authenticated customer portal with role-based access to orders, shipments, payments, contracts, and inventory.
+- Supported deployment of a QR-based attendance and continuing education credit tracker used by about 200 attendees at agricultural training events.
+- Use coding agents to help implement scoped changes, then review diffs and run checks before changes move forward.
 
 ## Projects
 
 ### Basketball Training Platform
-**In Development**
 
-Designing a scalable coach-client system for video-based training, workout management, and AI-assisted performance analysis.
+**In development**
+
+Built a working coach–athlete demo with role-based views and video-based workout workflows using Angular, Bun, Supabase, and Cloudflare Stream.
 
 ## Education
 
-### Eastern Washington University - Cheney, WA
-**Bachelor of Science in Computer Science** (2022)`;
+**B.S. in Computer Science** | Eastern Washington University, 2022`;
 
     const resumeContent = document.getElementById('resume-content');
     if (resumeContent) {
