@@ -67,7 +67,7 @@ I’m currently building a Model Context Protocol (MCP) server for a customer an
 
 ## Technical Skills
 
-- **Frontend:** Angular, TypeScript, Ionic, HTML, CSS
+- **Frontend:** Angular, JavaScript/TypeScript, Ionic, HTML, CSS
 - **Backend & data:** C#, .NET, REST APIs, SQL Server, PostgreSQL, Bun, Hono
 - **Cloud & tools:** Azure App Service, Azure Blob Storage, Docker, Git, GitHub Copilot
 - **Practices:** OAuth2, role-based access, automated testing, AI-assisted development
@@ -99,7 +99,7 @@ I’m currently building a Model Context Protocol (MCP) server for a customer an
 
     const resumeContent = document.getElementById('resume-content');
     if (resumeContent) {
-        fetch('resume.md?v=about2')
+        fetch('resume.md?v=skills3')
             .then(response => {
                 if (!response.ok) {
                     throw new Error('Resume markdown could not be loaded');
