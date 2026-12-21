@@ -40,3 +40,7 @@
     text-decoration: underline;
     text-underline-offset: .2em;
 }
+
+#workout-app {
+    scroll-margin-top: 5rem;
+}

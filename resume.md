@@ -36,7 +36,7 @@ I’m experimenting with building Model Context Protocol (MCP) servers for custo
 
 **[Manito Wellness](https://manitowellness.com/)** — A Spokane massage therapy site with service details and online booking through Acuity.
 
-**Basketball Training Platform** (in development) — Built a working coach–athlete demo with role-based views and video-based workout workflows using Angular, Bun, Supabase, and Cloudflare Stream.
+<strong id="workout-app">Workout Demo App</strong> (in development) — Built a working coach–athlete demo with role-based views and video-based workout workflows using Angular, Bun, Supabase, and Cloudflare Stream.
 
 **[Shot Lab](https://wet-ball-motion.julzdub.chatgpt.site/)** — A basketball simulator that shows how release angle and backspin affect a shot.
 
