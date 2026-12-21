@@ -42,4 +42,4 @@ I’m currently building a Model Context Protocol (MCP) server for a customer an
 
 **Workout Demo App** (in development) — Coaches assign basketball drills and track player progress. Players see their workouts and instructions for each drill.
 
-**[Shot Lab](https://wet-ball-motion.julzdub.chatgpt.site/)** — A basketball simulator that shows how release angle and backspin affect a shot.
+**[Shot Lab](https://wet-ball-motion.julzdub.chatgpt.site/)** — An interactive basketball shot simulator that models how release height, distance, and launch angle shape the ball’s path and its angle at the rim.
