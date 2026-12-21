@@ -40,12 +40,3 @@
     text-decoration: underline;
     text-underline-offset: .2em;
 }
-
-.workout-link {
-    display: inline-block;
-    padding: .6rem 0;
-    color: var(--accent, #075bc4);
-    font-size: .95rem;
-    font-weight: 650;
-    text-underline-offset: .2rem;
-}
