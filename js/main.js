@@ -63,7 +63,7 @@ Spokane, WA | Open to remote, hybrid, or relocation | [509-251-0217](tel:+150925
 
 Full-stack engineer with 4+ years building operational software, APIs, and cloud integrations. I work directly with stakeholders to turn real workflows into maintainable software, from nursery inventory to customer-facing tools. I use coding agents in a review-first development workflow.
 
-I’m experimenting with building Model Context Protocol (MCP) servers for customers and setting up internal AI infrastructure for my development workflow.
+I’m currently building a Model Context Protocol (MCP) server for a customer and setting up internal AI infrastructure for my development workflow.
 
 ## Technical Skills
 
@@ -99,7 +99,7 @@ I’m experimenting with building Model Context Protocol (MCP) servers for custo
 
     const resumeContent = document.getElementById('resume-content');
     if (resumeContent) {
-        fetch('resume.md?v=gallery1')
+        fetch('resume.md?v=about2')
             .then(response => {
                 if (!response.ok) {
                     throw new Error('Resume markdown could not be loaded');
