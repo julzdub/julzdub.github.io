@@ -1,6 +1,18 @@
 // Main JavaScript file for the resume website
 
 document.addEventListener('DOMContentLoaded', function() {
+    // A failed request may have finished before DOMContentLoaded. Retry it only once.
+    document.querySelectorAll('#workout-gallery img').forEach((image) => {
+        const retry = () => {
+            image.removeEventListener('error', retry);
+            const url = new URL(image.src);
+            url.searchParams.set('retry', '1');
+            image.src = url.href;
+        };
+        image.addEventListener('error', retry);
+        if (image.complete && image.naturalWidth === 0) retry();
+    });
+
     // Enable swipes and keyboard navigation without starting a slideshow.
     window.bootstrap?.Carousel.getOrCreateInstance('#workout-gallery', { interval: false });
 
